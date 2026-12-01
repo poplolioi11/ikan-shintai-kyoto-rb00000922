@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "醫官進退（京都大學藏乾、坤冊）轉錄 / Ikan shintai (Kyoto University manuscript): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/ikan-shintai-kyoto-rb00000922",
+  "url": "https://github.com/poplolioi11/ikan-shintai-kyoto-rb00000922",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "江戶時代",
+    "Edo Period",
+    "醫療行政",
+    "Medical Administration",
+    "醫官",
+    "Medical Officers",
+    "日本手稿",
+    "Japanese Manuscripts",
+    "醫官進退",
+    "Ikan shintai",
+    "眼科",
+    "Ophthalmology",
+    "外科",
+    "Surgery",
+    "幕府",
+    "Tokugawa Shogunate"
+  ],
+  "doi": "10.5281/zenodo.24724843"
+}
